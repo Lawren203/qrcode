@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QR Code SENAI</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+
+<body>
+
+  <div class="app">
+
+    <div class="card">
+
+      <div class="brand-bar"></div>
+
+      <header>
+        <h1>QR Code Generator</h1>
+        <p>Transforme links em QR Codes instantaneamente</p>
+      </header>
+
+      <div class="qr-area">
+        <div id="qrcode">
+          <span class="placeholder">Cole um link para gerar</span>
+        </div>
+      </div>
+
+      <div class="input-wrapper">
+        <input type="text" id="link" placeholder="https://exemplo.com" />
+        <button id="generateBtn">Gerar</button>
+      </div>
+
+      <footer>
+        SENAI • Projeto Web
+      </footer>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

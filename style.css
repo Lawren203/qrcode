@@ -1,0 +1,144 @@
+:root {
+  --orange: #f37021;
+  --blue: #003a8f;
+  --bg: #eef2f7;
+  --text: #1a1a1a;
+  --gray: #6b7280;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #001f4d, #f37021);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* CONTAINER */
+.app {
+  width: 100%;
+  max-width: 400px;
+  padding: 20px;
+}
+
+/* CARD MAIS REALISTA */
+.card {
+  background: white;
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow:
+    0 10px 25px rgba(0,0,0,0.15),
+    0 2px 8px rgba(0,0,0,0.08);
+  animation: fadeIn 0.4s ease;
+}
+
+/* BARRA IDENTIDADE */
+.brand-bar {
+  height: 5px;
+  border-radius: 8px;
+  background: linear-gradient(90deg, var(--orange), var(--blue));
+  margin-bottom: 20px;
+}
+
+/* HEADER */
+header h1 {
+  font-size: 22px;
+  color: var(--text);
+}
+
+header p {
+  font-size: 13px;
+  color: var(--gray);
+  margin-top: 4px;
+  margin-bottom: 20px;
+}
+
+/* QR AREA */
+.qr-area {
+  background: #f9fafb;
+  border: 1px dashed #ddd;
+  border-radius: 14px;
+  padding: 24px;
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+
+.qr-area.active {
+  border-style: solid;
+  border-color: var(--blue);
+}
+
+#qrcode {
+  min-height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.placeholder {
+  color: #9ca3af;
+  font-size: 13px;
+}
+
+/* INPUT COM BOTÃO EMBUTIDO */
+.input-wrapper {
+  display: flex;
+  background: #f3f4f6;
+  border-radius: 10px;
+  padding: 5px;
+  gap: 5px;
+}
+
+input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  padding: 10px;
+  outline: none;
+  font-size: 14px;
+}
+
+button {
+  background: var(--blue);
+  border: none;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+button:hover {
+  background: var(--orange);
+}
+
+/* FOOTER */
+footer {
+  margin-top: 18px;
+  font-size: 11px;
+  color: var(--gray);
+  text-align: center;
+}
+
+/* ANIMAÇÕES */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.qr-fade {
+  animation: qrFade 0.3s ease;
+}
+
+@keyframes qrFade {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
